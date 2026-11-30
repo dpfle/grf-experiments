@@ -5,7 +5,7 @@
 Installation of our fork of `grf` that implements the fixed-point tree algorithm can be done through the `remotes` or `devtools` libraries:
 ```R
 # install.packages("remotes")
-remotes::install_github("dfleis/grf", subdir = "r-package/grf")
+remotes::install_github("dpfle/grf", subdir = "r-package/grf")
 ```
 
 # Windows
@@ -49,7 +49,7 @@ library(git2r)
 tmp_dir <- paste(getwd(), "tmp_dir", sep = "/")
 dir.create(tmp_dir, recursive = TRUE)
 #clone("https://github.com/grf-labs/grf.git", tmp_dir)
-clone("https://github.com/dfleis/grf.git", tmp_dir)
+clone("https://github.com/dpfle/grf.git", tmp_dir)
 ```
 
 ### Step 4c: Build the package
