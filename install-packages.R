@@ -16,8 +16,8 @@ suppressMessages(source("utils/utils-packages.R", print.eval = TRUE))
 ### Load random function generator package for settings 4 (VCM) and 5 (HTE)
 message("Loading package `rfg`...")
 if (!requireNamespace("rfg", quietly = TRUE)) {
-  message("\tInstalling package `rfg` from `github.com/dfleis/rfg`")
-  remotes::install_github("dfleis/rfg")
+  message("\tInstalling package `rfg` from `github.com/dpfle/rfg`")
+  remotes::install_github("dpfle/rfg")
 }
 success.rfg <- require(rfg, quietly = TRUE)
 message("Successfully loaded `rfg`?\t", success.rfg)
@@ -25,8 +25,8 @@ message("Successfully loaded `rfg`?\t", success.rfg)
 ### Load the fork of `grf` with the FPT method
 message("Loading fork of `grf` with the FPT implementation...")
 if (!requireNamespace("grf", quietly = TRUE)) {
-  message("\tInstalling package `grf` from `github.com/dfleis/grf`")
-  remotes::install_github("dfleis/grf", subdir = "r-package/grf")
+  message("\tInstalling package `grf` from `github.com/dpfle/grf`")
+  remotes::install_github("dpfle/grf", subdir = "r-package/grf")
 }
 success.grf <- require(grf, quietly = TRUE)
 message("Successfully loaded `grf`?\t", success.grf)
@@ -39,6 +39,6 @@ if (!requireNamespace("grf", quietly = TRUE)) {
       !isTRUE("method" %in% formalArgs(grf::multi_arm_causal_forest))) {
     stop("The installed version of `grf` does not contain the FPT implementation.",
          "\nPlease install the package from \"github.com/grf\" via",
-         "\n\tdevtools::install_github(\"dfleis/grf\", subdir = \"r-package/grf\")")
+         "\n\tdevtools::install_github(\"dpfle/grf\", subdir = \"r-package/grf\")")
   }
 }
